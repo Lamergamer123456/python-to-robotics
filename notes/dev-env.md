@@ -37,10 +37,17 @@ git push → Send local commits to the remote repository on GitHub
 ### Commands Learned
 
 git --version
+
 git init (this is how we make our directory a repo)
+
 git status
+
 git add .
+
 git remote add origin <repository-url>
+
 git remote -v
+
 git branch -M main
+
 git push -u origin main
