@@ -40,7 +40,6 @@ git --version
 git init (this is how we make our directory a repo)
 git status
 git add .
-git commit -m "message"
 git remote add origin <repository-url>
 git remote -v
 git branch -M main
